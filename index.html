@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Electrical & Electronics Engineering and Python Full-Stack Development portfolio">
+	<title>Engineering &amp; Full-Stack Portfolio | MOHAMMED ABDUL SUBHAN</title>
+	<style>
+		:root {
+			color-scheme: dark;
+			--bg: #0b1220;
+			--panel: #111c33;
+			--text: #e8eef8;
+			--muted: #aab8cc;
+			--accent: #55e0c0;
+			--line: #26364d;
+		}
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; }
+		body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, sans-serif; }
+		a { color: inherit; text-decoration: none; }
+		.container { width: min(1080px, 90%); margin: 0 auto; }
+		header { position: sticky; top: 0; z-index: 2; background: rgb(11 18 32 / 94%); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+		nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+		.brand { font-weight: 800; letter-spacing: .04em; }
+		.brand span, .eyebrow { color: var(--accent); }
+		.nav-links { display: flex; flex-wrap: wrap; gap: 22px; color: var(--muted); font-size: .94rem; }
+		.nav-links a:hover, .nav-links a:focus-visible { color: var(--accent); }
+		section { padding: 76px 0; scroll-margin-top: 68px; }
+		.hero { min-height: 70vh; display: grid; align-items: center; padding: 92px 0; }
+		.hero h1 { max-width: 780px; margin: 10px 0 16px; font-size: clamp(2.4rem, 6.5vw, 4.6rem); line-height: 1.06; letter-spacing: -.04em; }
+		.hero p, .intro { max-width: 720px; color: var(--muted); }
+		.hero p { font-size: 1.12rem; }
+		.eyebrow { font-size: .82rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+		.button { display: inline-block; margin-top: 16px; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 7px; color: var(--accent); font-weight: 700; transition: 0.2s ease; }
+		.button:hover { background: var(--accent); color: var(--bg); }
+		h2 { margin: 0 0 24px; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; }
+		.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+		.card { padding: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+		.card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+		.card p, .card li { color: var(--muted); }
+		.card p { margin: 0; }
+		.card ul { margin: 10px 0 0; padding-left: 20px; }
+		.tag-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+		.tag { padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .9rem; }
+		.contact { padding-bottom: 90px; }
+		footer { padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+		@media (max-width: 560px) { nav { align-items: flex-start; flex-direction: column; padding: 14px 0; } .nav-links { gap: 12px 18px; } section { padding: 58px 0; } .hero { min-height: auto; padding: 76px 0; } }
+	</style>
+</head>
+<body>
+	<header>
+		<nav class="container" aria-label="Main navigation">
+			<a class="brand" href="#home">MOHAMMED ABDUL <span>SUBHAN</span></a>
+			<div class="nav-links">
+				<a href="#about">About</a>
+				<a href="#skills">Skills</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</div>
+		</nav>
+	</header>
+	<main>
+		<section class="hero container" id="home">
+			<div>
+				<div class="eyebrow">Electrical &amp; Electronics Engineering · Python Full-Stack Development</div>
+				<h1>Building practical hardware &amp; software solutions.</h1>
+				<p>Hi, I’m <strong>Mohammed Abdul Subhan</strong>, an electrical and electronics engineer and Python full-stack developer. I bridge the gap between circuit design, embedded systems, clean energy, and scalable web applications.</p>
+				<a class="button" href="#projects">Explore my work ↓</a>
+			</div>
+		</section>
+
+		<section id="about">
+			<div class="container">
+				<div class="eyebrow">A little about me</div>
+				<h2>Engineering with curiosity, powered by code.</h2>
+				<p class="intro">I enjoy taking ideas from schematics and wireframes to working prototypes and deployed web apps. My interests span electronics, control systems, and renewable energy on the hardware side—combined with Python backend APIs, databases, and responsive front-end interfaces on the IT side.</p>
+			</div>
+		</section>
+
+		<section id="skills">
+			<div class="container">
+				<div class="eyebrow">What I work with</div>
+				<h2>Technical skills</h2>
+				<div class="grid">
+					<article class="card">
+						<h3>Electrical systems</h3>
+						<p>Power and electrical engineering fundamentals.</p>
+						<div class="tag-list">
+							<span class="tag">Circuit analysis</span>
+							<span class="tag">Power systems</span>
+							<span class="tag">Electrical machines</span>
+							<span class="tag">Renewable energy</span>
+							<span class="tag">Wiring &amp; safety</span>
+						</div>
+					</article>
+					<article class="card">
+						<h3>Electronics &amp; embedded</h3>
+						<p>Designing and testing electronic hardware and embedded devices.</p>
+						<div class="tag-list">
+							<span class="tag">Analog / digital electronics</span>
+							<span class="tag">PCB design</span>
+							<span class="tag">Microcontrollers</span>
+							<span class="tag">Sensors</span>
+							<span class="tag">Instrumentation</span>
+						</div>
+					</article>
+					<article class="card">
+						<h3>Python Full-Stack &amp; IT</h3>
+						<p>Building end-to-end web applications, REST APIs, and databases.</p>
+						<div class="tag-list">
+							<span class="tag">Python</span>
+							<span class="tag">Django / Flask</span>
+							<span class="tag">HTML / CSS / JS</span>
+							<span class="tag">React</span>
+							<span class="tag">SQL / PostgreSQL</span>
+							<span class="tag">REST APIs</span>
+							<span class="tag">Git &amp; GitHub</span>
+						</div>
+					</article>
+					<article class="card">
+						<h3>Engineering tools</h3>
+						<p>Tools for simulation, development, and technical documentation.</p>
+						<div class="tag-list">
+							<span class="tag">MATLAB / Simulink</span>
+							<span class="tag">LTspice</span>
+							<span class="tag">Arduino</span>
+							<span class="tag">AutoCAD Electrical</span>
+							<span class="tag">VS Code</span>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="projects">
+			<div class="container">
+				<div class="eyebrow">Selected work</div>
+				<h2>Projects</h2>
+				<div class="grid">
+					<article class="card">
+						<h3>Solar power monitoring system</h3>
+						<p>Prototype for measuring panel voltage, current, and power, with live readings from a microcontroller.</p>
+						<ul>
+							<li>Voltage and current sensing</li>
+							<li>Data display and system testing</li>
+						</ul>
+					</article>
+					<article class="card">
+						<h3>Smart home energy monitor</h3>
+						<p>Concept for tracking electrical usage and helping users understand energy consumption.</p>
+						<ul>
+							<li>Sensor integration</li>
+							<li>Embedded data processing</li>
+						</ul>
+					</article>
+					<article class="card">
+						<h3>Motor speed controller</h3>
+						<p>Control-system study exploring adjustable motor speed and feedback-based performance.</p>
+						<ul>
+							<li>PWM control</li>
+							<li>Simulation and prototype validation</li>
+						</ul>
+					</article>
+					<article class="card">
+						<h3>Full-stack energy dashboard</h3>
+						<p>Web application built with Python and a responsive front end to log, visualize, and manage real-time sensor data.</p>
+						<ul>
+							<li>Python / Django REST API backend</li>
+							<li>Database storage &amp; live charts</li>
+						</ul>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="contact" id="contact">
+			<div class="container">
+				<div class="eyebrow">Get in touch</div>
+				<h2>Let’s build something useful.</h2>
+				<p class="intro">Open to electrical engineering, embedded systems, and Python full-stack developer roles, internships, and collaborations.</p>
+				<a class="button" href="mailto:your.email@example.com">Email me</a>
+			</div>
+		</section>
+	</main>
+	<footer>
+		<div class="container">© 2027 Mohammed Abdul Subhan · Electrical &amp; Electronics Engineering &amp; Python Full-Stack Development</div>
+	</footer>
+</body>
+</html>
